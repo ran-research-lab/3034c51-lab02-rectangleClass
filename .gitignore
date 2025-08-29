@@ -1,0 +1,14 @@
+# CMake build directories
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/install_manifest.txt
+
+# Executables and binaries
+main
+test
+
+# Object files
+*.o
